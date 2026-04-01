@@ -14,10 +14,10 @@ export default function Index() {
         style={{ width: 200, height: 100 }}
       /> */}
 
-      {/* <Image
+      <Image
         source={require("@/assets/images/react-logo.png")}
         style={{ width: 100, height: 100 }}
-      /> */}
+      />
 
     </View>
   );
